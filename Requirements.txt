@@ -1,0 +1,5 @@
+Python
+beautifulsoup4
+requests
+pandas
+Jupyter notebook
